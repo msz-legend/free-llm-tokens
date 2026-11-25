@@ -1,8 +1,8 @@
-﻿# free-llm-tokens 日报 2026-11-24
+﻿# free-llm-tokens 日报 2026-11-25
 
-feeds：openrouter OK（15 free / 474）・mnfst OK（16，快照 2026-11-15）
+feeds：openrouter OK（14 free / 472）・mnfst OK（16，快照 2026-11-15）
 
-门槛筛选（pass/global31・条件通过1・被筛2）
+门槛筛选（pass/global30・条件通过1・被筛2）
 
 ## 通过/条件通过
 
@@ -12,7 +12,6 @@ feeds：openrouter OK（15 free / 474）・mnfst OK（16，快照 2026-11-15）
 - openrouter / particle-ai/particle-1:free
 - openrouter / recursive/flint-v1.0:free
 - openrouter / nvidia/nemotron-3.5-super-vl:free
-- openrouter / dots-studio/dots-3-note-preview:free
 - openrouter / nvidia/nemotron-3.5-lightning:free
 - openrouter / nvidia/nemotron-3-ultra-550b-a55b:free
 - openrouter / nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
@@ -47,7 +46,6 @@ feeds：openrouter OK（15 free / 474）・mnfst OK（16，快照 2026-11-15）
 - +particle-ai/particle-1:free
 - +recursive/flint-v1.0:free
 - +nvidia/nemotron-3.5-super-vl:free
-- +dots-studio/dots-3-note-preview:free
 - +nvidia/nemotron-3.5-lightning:free
 - +nvidia/nemotron-3-ultra-550b-a55b:free
 - +nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free

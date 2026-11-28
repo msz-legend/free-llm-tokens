@@ -1,12 +1,11 @@
-﻿# free-llm-tokens 日报 2026-11-27
+﻿# free-llm-tokens 日报 2026-11-28
 
-feeds：openrouter OK（14 free / 477）・mnfst OK（16，快照 2026-11-15）
+feeds：openrouter OK（13 free / 476）・mnfst OK（16，快照 2026-11-15）
 
-门槛筛选（pass/global30・条件通过1・被筛2）
+门槛筛选（pass/global29・条件通过1・被筛2）
 
 ## 通过/条件通过
 
-- openrouter / inclusionai/ling-3.2-flash:free
 - openrouter / baidu/ernie-5.5-flash-preview:free
 - openrouter / liquid/lfm-3-1.7b:free
 - openrouter / particle-ai/particle-1:free
@@ -40,7 +39,6 @@ feeds：openrouter OK（14 free / 477）・mnfst OK（16，快照 2026-11-15）
 
 ## 模型集变化
 
-- +inclusionai/ling-3.2-flash:free
 - +baidu/ernie-5.5-flash-preview:free
 - +liquid/lfm-3-1.7b:free
 - +particle-ai/particle-1:free

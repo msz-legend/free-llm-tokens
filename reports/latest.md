@@ -1,11 +1,12 @@
-﻿# free-llm-tokens 日报 2026-12-04
+﻿# free-llm-tokens 日报 2026-12-05
 
-feeds：openrouter OK（15 free / 468）・mnfst OK（16，快照 2026-11-15）
+feeds：openrouter OK（16 free / 472）・mnfst OK（16，快照 2026-11-15）
 
-门槛筛选（pass/global31・条件通过1・被筛2）
+门槛筛选（pass/global32・条件通过1・被筛2）
 
 ## 通过/条件通过
 
+- openrouter / stealth/tinsel-alpha
 - openrouter / ~recursive/flint-latest:free
 - openrouter / recursive/flint-v1.1:free
 - openrouter / scaledown/toolcall:free
@@ -41,6 +42,7 @@ feeds：openrouter OK（15 free / 468）・mnfst OK（16，快照 2026-11-15）
 
 ## 模型集变化
 
+- +stealth/tinsel-alpha
 - +~recursive/flint-latest:free
 - +recursive/flint-v1.1:free
 - +scaledown/toolcall:free

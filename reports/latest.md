@@ -1,6 +1,6 @@
-﻿# free-llm-tokens 日报 2026-12-10
+﻿# free-llm-tokens 日报 2026-12-11
 
-feeds：openrouter OK（14 free / 474）・mnfst OK（17，快照 2026-11-15）
+feeds：openrouter OK（14 free / 473）・mnfst OK（18，快照 2026-11-15）
 
 门槛筛选（pass/global30・条件通过1・被筛2）
 

@@ -1,12 +1,11 @@
-﻿# free-llm-tokens 日报 2026-12-15
+﻿# free-llm-tokens 日报 2026-12-16
 
-feeds：openrouter OK（16 free / 469）・mnfst OK（18，快照 2026-11-15）
+feeds：openrouter OK（17 free / 473）・mnfst OK（18，快照 2026-11-15）
 
-门槛筛选（pass/global32・条件通过1・被筛2）
+门槛筛选（pass/global31・条件通过1・被筛4）
 
 ## 通过/条件通过
 
-- openrouter / meta/muse-ember-1.1:free
 - openrouter / ~recursive/flint-latest:free
 - openrouter / recursive/flint-v1.1:free
 - openrouter / scaledown/toolcall:free
@@ -42,7 +41,8 @@ feeds：openrouter OK（16 free / 469）・mnfst OK（18，快照 2026-11-15）
 
 ## 模型集变化
 
-- +meta/muse-ember-1.1:free
+- +google/lyria-4
+- +scaledown/toolcall-fast:free
 - +~recursive/flint-latest:free
 - +recursive/flint-v1.1:free
 - +scaledown/toolcall:free

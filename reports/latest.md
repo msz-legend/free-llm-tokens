@@ -1,4 +1,4 @@
-﻿# free-llm-tokens 日报 2026-12-20
+﻿# free-llm-tokens 日报 2026-12-21
 
 feeds：openrouter OK（18 free / 479）・mnfst OK（19，快照 2026-11-15）
 

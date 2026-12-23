@@ -1,8 +1,8 @@
-﻿# free-llm-tokens 日报 2026-12-22
+﻿# free-llm-tokens 日报 2026-12-23
 
 feeds：openrouter OK（18 free / 488）・mnfst OK（19，快照 2026-11-15）
 
-门槛筛选（pass/global32・条件通过1・被筛4）
+门槛筛选（pass/global33・条件通过1・被筛3）
 
 ## 通过/条件通过
 
@@ -11,6 +11,7 @@ feeds：openrouter OK（18 free / 488）・mnfst OK（19，快照 2026-11-15）
 - openrouter / recursive/flint-v1.1:free
 - openrouter / scaledown/toolcall:free
 - openrouter / liquid/lfm-3-1.7b:free
+- openrouter / particle-ai/particle-1:free
 - openrouter / nvidia/nemotron-3.5-super-vl:free
 - openrouter / ~z-ai/glm-latest:free
 - openrouter / z-ai/glm-5.3:free
@@ -44,11 +45,11 @@ feeds：openrouter OK（18 free / 488）・mnfst OK（19，快照 2026-11-15）
 
 - +prime-intellect/intellect-4:free
 - +google/lyria-4
-- +scaledown/toolcall-fast:free
 - +~recursive/flint-latest:free
 - +recursive/flint-v1.1:free
 - +scaledown/toolcall:free
 - +liquid/lfm-3-1.7b:free
+- +particle-ai/particle-1:free
 - +nvidia/nemotron-3.5-super-vl:free
 - +~z-ai/glm-latest:free
 - +z-ai/glm-5.3:free
